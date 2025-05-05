@@ -1,1 +1,1 @@
-Welcome to the OSS_9 wiki!
+main: AI 기반 화재 취약 지역 사전 감지 및 시각화 서비스
